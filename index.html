@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Mentor || Browsers Extension</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <div class="container">
+        <div id="extensionLightDarkContainer">
+            <img src="white-logo.png" alt="white-logo" width="150px" id="lightLogo">
+            <img src="black-logo.png" alt="white-logo" width="150px" id="darkLogo">
+            <div class="light-dark-mode">
+                <div id="lightMode">
+                    <img src="icon-sun.svg" alt="icon-sun" id="light">
+                </div>
+
+                <div id="darkMode">
+                    <img src="icon-moon.svg" alt="icon-moon" id="dark">
+                </div>
+            </div>
+        </div>
+
+        <div id="extensionList">
+            <h2 id="extensionText">Extensions List</h2>
+            <div class="btn">
+                <button id="all">All</button>
+                <button id="active">Active</button>
+                <button id="inactive">Inactive</button>
+            </div>
+        </div>
+
+        <div class="extensionContainer">
+            <div id="devLens">
+                <div class="main-content">
+                    <img src="logo-devlens.svg" alt="logo-devlens" width="50px">
+                    <div class="content">
+                        <h3 class="contentText">DevLens</h3>
+                        <p class="contentParagraph">Quickly inspect page layouts and visualize element boundaries. </p>
+                    </div>
+                </div>
+                <div class="remove-btns">
+                    <button class="remove">Remove</button>
+
+                    <div class="switches">
+                        <div class="switch"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="styleSpy">
+                <div class="main-content">
+                    <img src="logo-style-spy.svg" alt="logo-style-spy" width="50px">
+                    <div class="content">
+                        <h3 class="contentText">StyleSpy</h3>
+                        <p class="contentParagraph">Instantly analyze and copy CSS from any webpage element.</p>
+                    </div>
+                </div>
+                <div class="remove-btns">
+                    <button class="remove">Remove</button>
+
+                    <div class="switches">
+                        <div class="switch"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="speedBoost">
+                <div class="main-content">
+                    <img src="logo-speed-boost.svg" alt="logo-speed-boost" width="50px">
+                    <div class="content">
+                        <h3 class="contentText">SpeedBoost</h3>
+                        <p class="contentParagraph">Optimizes browser resouce usage to accelerate page loading.</p>
+                    </div>
+                </div>
+                <div class="remove-btns">
+                    <button class="remove">Remove</button>
+
+                    <div class="switches-gray">
+                        <div class="switch"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="jsonWizard">
+                <div class="main-content">
+                    <img src="logo-json-wizard.svg" alt="logo-json-wizard" width="50px">
+                    <div class="content">
+                        <h3 class="contentText">JSONWizard</h3>
+                        <p class="contentParagraph">Formats, validates, and prettifies JSON responses in-browser.</p>
+                    </div>
+                </div>
+                <div class="remove-btns">
+                    <button class="remove">Remove</button>
+
+                    <div class="switches">
+                        <div class="switch"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tabMasterPro">
+                <div class="main-content">
+                    <img src="logo-tab-master-pro.svg" alt="logo-tab-master-pro" width="50px">
+                    <div class="content">
+                        <h3 class="contentText">TabMaster Pro</h3>
+                        <p class="contentParagraph">Organizers browser tabs into groups and sessions </p>
+                    </div>
+                </div>
+                <div class="remove-btns">
+                    <button class="remove">Remove</button>
+
+                    <div class="switches">
+                        <div class="switch"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="viewportBuddy">
+                <div class="main-content">
+                    <img src="logo-viewport-buddy.svg" alt="logo-viewport-buddy" width="50px">
+                    <div class="content">
+                        <h3 class="contentText">ViewportBuddy</h3>
+                        <p class="contentParagraph">Simulates various screen resolutions directly within the browser</p>
+                    </div>
+                </div>
+                <div class="remove-btns">
+                    <button class="remove">Remove</button>
+
+                    <div class="switches-gray">
+                        <div class="switch"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="markupNotes">
+                <div class="main-content">
+                    <img src="logo-markup-notes.svg" alt="logo-markup-notes" width="50px">
+                    <div class="content">
+                        <h3 class="contentText">Markup Notes</h3>
+                        <p class="contentParagraph">Enables annotation and notes directly onto webpages for collaborative debugging </p>
+                    </div>
+                </div>
+                <div class="remove-btns">
+                    <button class="remove">Remove</button>
+
+                    <div class="switches">
+                        <div class="switch"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="gridGuides">
+                <div class="main-content">
+                    <img src="logo-grid-guides.svg" alt="logo-grid-guides" width="50px">
+                    <div class="content">
+                        <h3 class="contentText">GridGuides</h3>
+                        <p class="contentParagraph">Overlay customizable grids and alignment guides on any webpage.</p>
+                    </div>
+                </div>
+                <div class="remove-btns">
+                    <button class="remove">Remove</button>
+
+                    <div class="switches-gray">
+                        <div class="switch"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="palettePicker">
+                <div class="main-content">
+                    <img src="logo-palette-picker.svg" alt="logo-palette-picker" width="50px">
+                    <div class="content">
+                        <h3 class="contentText">Palette Picker</h3>
+                        <p class="contentParagraph">Instantly extracts color palettes from any webpage  </p>
+                    </div>
+                </div>
+                <div class="remove-btns">
+                    <button class="remove">Remove</button>
+
+                    <div class="switches">
+                        <div class="switch"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="linkChecker">
+                <div class="main-content">
+                    <img src="logo-link-checker.svg" alt="logo-link-checker" width="50px">
+                    <div class="content">
+                        <h3 class="contentText">LinkChecker</h3>
+                        <p class="contentParagraph">Scans and highlights broken links on any page. </p>
+                    </div>
+                </div>
+                <div class="remove-btns">
+                    <button class="remove">Remove</button>
+
+                    <div class="switches">
+                        <div class="switch"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="domsnapShot">
+                <div class="main-content">
+                    <img src="logo-dom-snapshot.svg" alt="logo-dom-snapshot" width="50px">
+                    <div class="content">
+                        <h3 class="contentText">DOM Snapshot</h3>
+                        <p class="contentParagraph">Capture and export DOM structures quickly.</p>
+                    </div>
+                </div>
+                <div class="remove-btns">
+                    <button class="remove">Remove</button>
+
+                    <div class="switches-gray">
+                        <div class="switch"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="consolePlus">
+                <div class="main-content">
+                    <img src="img/logo-console-plus.svg" alt="logo-console-plus" width="50px">
+                    <div class="content">
+                        <h3 class="contentText">ConsolePlus</h3>
+                        <p class="contentParagraph">Enhanced developer console with advanced filtering and logging.</p>
+                    </div>
+                </div>
+                <div class="remove-btns">
+                    <button class="remove">Remove</button>
+
+                    <div class="switches">
+                        <div class="switch"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
